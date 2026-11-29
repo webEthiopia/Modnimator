@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modnimator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" type="module" defer></script>
+  </head>
+  <body>
+    <div id="scene" class="panel" data-area="center" data-hidden="false">
+      <canvas id="scene-view"></canvas>
+    </div>
+
+    <div class="resizer resizer-h" id="resizer-bottom"></div>
+
+    <div id="timeline" class="panel" data-area="bottom" data-hidden="false">
+      <div class="drag-handle" draggable="true">Timeline</div>
+    </div>
+
+    <div class="resizer resizer-v" id="resizer-right"></div>
+
+    <aside id="tools" class="panel" data-area="right" data-hidden="false">
+      <div class="drag-handle" draggable="true">Tools</div>
+    </aside>
+  </body>
+</html>
